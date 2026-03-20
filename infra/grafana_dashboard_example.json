@@ -1,0 +1,29 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "AI Travel Circuit Breaker Overview",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "CB Failures",
+        "targets": [
+          { "expr": "sum(cb_failures_total) by (service)", "legendFormat": "{{service}}" }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "CB Opens",
+        "targets": [
+          { "expr": "sum(cb_opens_total) by (service)", "legendFormat": "{{service}}" }
+        ]
+      },
+      {
+        "type": "gauge",
+        "title": "CB Open State",
+        "targets": [
+          { "expr": "max(cb_is_open) by (service)", "legendFormat": "{{service}}" }
+        ]
+      }
+    ]
+  }
+}

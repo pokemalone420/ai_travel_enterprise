@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+SQLAlchemy
+requests
+stripe
+pytest
+flake8
+requests-mock
+redis
+vcrpy
+prometheus_client
+testcontainers
+httpx

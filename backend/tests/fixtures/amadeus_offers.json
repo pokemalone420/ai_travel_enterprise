@@ -1,0 +1,11 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "price": { "total": "399.50" },
+      "itineraries": [
+        { "segments": [ { "carrierCode": "AA" } ] }
+      ]
+    }
+  ]
+}
